@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skill">Skills</a>
+    <a href="#interest">Interests</a>
+    <a href="#contact">Contacts</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-container">
+    
+    <div class="profile-img">
+      <img src="9791f58c-f55e-49b7-8d32-15fbd1937526.jfif" alt="profile">
+    </div>
+
+    <div class="hero-text">
+      <h2>Eros Andrei A.</h2>
+      <h1>VILLARE</h1>
+      <p>BSIT - Universidad De Dagupan</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="cards reveal">
+  <div class="card">
+
+    <div class="card-icon">
+      <i class="fas fa-user"></i>
+    </div>
+
+    <h3>ABOUT ME</h3>
+
+    <p>
+      I’m Eros Andrei A. Villare, an 18-year-old student currently taking up Bachelor of Science in Information Technology (BSIT) at Universidad de Dagupan. I graduated from St. John Cathedral School Inc.
+    </p>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skill" class="cards reveal">
+  <div class="card">
+
+    <div class="card-icon">
+      <i class="fas fa-code"></i>
+    </div>
+
+    <h3>SKILLS</h3>
+
+    <p>
+      I have basic knowledge in information technology, including computer troubleshooting and software applications. I am eager to learn and continuously improve my skills. I am adaptable, hardworking, and have strong teamwork and communication skills.
+    </p>
+
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interest" class="cards reveal">
+  <div class="card">
+
+    <div class="card-icon">
+      <i class="fas fa-lightbulb"></i>
+    </div>
+
+    <h3>INTERESTS</h3>
+
+    <p>
+      I enjoy learning programming and improving my coding skills. I also love to ride my motorcycle with my friends, and travel with them. And I also love to play with my cat.
+    </p>
+
+    <div class="interest-images">
+
+      <div class="interest-item">
+        <img src="images.jfif" alt="Coding">
+        <p>Coding</p>
+      </div>
+
+      <div class="interest-item">
+        <img src="images (1).jfif" alt="Gaming">
+        <p>Gaming</p>
+      </div>
+
+      <div class="interest-item">
+        <img src="d9aa4175-d3ac-43a2-b288-e4efd12e6a42.jfif" alt="Tambike">
+        <p>Tambike</p>
+      </div>
+
+      <div class="interest-item">
+        <img src="8154d099-a12e-4c08-b490-0ce8d9bea17f.jfif" alt="Travel">
+        <p>Travel</p>
+      </div>
+
+      <div class="interest-item">
+        <img src="98085f98-b0a9-4989-b7a8-1b9378ca31f1.jfif" alt="My Cat">
+        <p>My Cat</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact reveal">
+
+  <a href="mailto:andreivillare16@gmail.com" class="contact-box">
+    <div class="icon">
+      <i class="fas fa-envelope"></i>
+    </div>
+
+    <h4>Email</h4>
+    <p>andreivillare16@gmail.com</p>
+  </a>
+
+  <a href="https://www.facebook.com/share/1BNC4zS3nW/" target="_blank" class="contact-box">
+    <div class="icon">
+      <i class="fab fa-facebook-f"></i>
+    </div>
+
+    <h4>Facebook</h4>
+    <p>Eros Andrei Villare</p>
+  </a>
+
+  <a href="https://www.instagram.com/andrei_villare?igsh=MTNxcWFmZHo1NWhuNg==" target="_blank" class="contact-box">
+    <div class="icon">
+      <i class="fab fa-instagram"></i>
+    </div>
+
+    <h4>Instagram</h4>
+    <p>@andrei_villare</p>
+  </a>
+
+</section>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("active");
+      }
+    });
+  });
+
+  document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
